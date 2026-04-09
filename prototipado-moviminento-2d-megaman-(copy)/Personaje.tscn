@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b85qltkisvd58"]
+
+[ext_resource type="Script" uid="uid://kalj7wyhxmgs" path="res://character_body_2d.gd" id="1_48aib"]
+[ext_resource type="Texture2D" uid="uid://b0jjapsqlmkgw" path="res://icon.svg" id="2_47rpa"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_47rpa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_47rpa")
+}],
+"loop": true,
+"name": &"Apariencia",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w730s"]
+size = Vector2(130, 127)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=201282837]
+position = Vector2(418, 393)
+script = ExtResource("1_48aib")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1304276092]
+sprite_frames = SubResource("SpriteFrames_47rpa")
+animation = &"Apariencia"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1280214272]
+position = Vector2(2, 0.5)
+shape = SubResource("RectangleShape2D_w730s")
